@@ -1,0 +1,251 @@
+ChatGPT inputs: 50, AI Mode inputs: 30, SERP queries: 30
+[serp] prompt 1: 0 organic results
+[serp] prompt 2: 9 organic results
+[serp] prompt 3: 9 organic results
+[serp] prompt 4: 8 organic results
+[serp] prompt 5: 7 organic results
+[serp] prompt 6: 9 organic results
+[serp] prompt 7: 9 organic results
+[serp] prompt 8: 8 organic results
+[serp] prompt 9: 8 organic results
+[serp] prompt 10: 9 organic results
+[serp] prompt 11: 9 organic results
+[serp] prompt 12: 7 organic results
+[serp] prompt 13: 0 organic results
+[serp] prompt 14: 8 organic results
+[serp] prompt 15: 0 organic results
+[serp] prompt 16: 8 organic results
+[serp] prompt 17: 7 organic results
+[serp] prompt 18: 8 organic results
+[serp] prompt 19: 9 organic results
+[serp] prompt 20: 0 organic results
+[serp] prompt 21: 7 organic results
+[serp] prompt 22: 8 organic results
+[serp] prompt 23: 9 organic results
+[serp] prompt 24: 9 organic results
+[serp] prompt 25: 9 organic results
+[serp] prompt 26: 9 organic results
+[serp] prompt 27: 9 organic results
+[serp] prompt 28: 8 organic results
+[serp] prompt 29: 9 organic results
+[serp] prompt 30: 8 organic results
+[chatgpt] sd_mxbgfh1j1m9eq9ewxc status=running after 0s
+[chatgpt] sd_mxbgfh1j1m9eq9ewxc status=running after 16s
+[chatgpt] sd_mxbgfh1j1m9eq9ewxc status=running after 32s
+[chatgpt] sd_mxbgfh1j1m9eq9ewxc status=running after 47s
+[chatgpt] sd_mxbgfh1j1m9eq9ewxc status=running after 63s
+[chatgpt] sd_mxbgfh1j1m9eq9ewxc status=running after 79s
+[chatgpt] sd_mxbgfh1j1m9eq9ewxc status=running after 95s
+[chatgpt] sd_mxbgfh1j1m9eq9ewxc status=running after 111s
+[chatgpt] sd_mxbgfh1j1m9eq9ewxc status=running after 126s
+[chatgpt] sd_mxbgfh1j1m9eq9ewxc status=running after 142s
+[chatgpt] sd_mxbgfh1j1m9eq9ewxc status=running after 158s
+[chatgpt] sd_mxbgfh1j1m9eq9ewxc status=running after 174s
+[chatgpt] sd_mxbgfh1j1m9eq9ewxc status=running after 189s
+[chatgpt] sd_mxbgfh1j1m9eq9ewxc status=running after 205s
+[chatgpt] sd_mxbgfh1j1m9eq9ewxc status=running after 221s
+[chatgpt] sd_mxbgfh1j1m9eq9ewxc status=running after 237s
+[chatgpt] sd_mxbgfh1j1m9eq9ewxc status=running after 252s
+[chatgpt] sd_mxbgfh1j1m9eq9ewxc status=running after 268s
+[chatgpt] sd_mxbgfh1j1m9eq9ewxc status=running after 284s
+[chatgpt] sd_mxbgfh1j1m9eq9ewxc status=running after 300s
+[chatgpt] sd_mxbgfh1j1m9eq9ewxc status=running after 316s
+[chatgpt] sd_mxbgfh1j1m9eq9ewxc status=running after 331s
+[chatgpt] sd_mxbgfh1j1m9eq9ewxc status=running after 347s
+[chatgpt] sd_mxbgfh1j1m9eq9ewxc status=running after 363s
+[chatgpt] sd_mxbgfh1j1m9eq9ewxc status=running after 379s
+[chatgpt] sd_mxbgfh1j1m9eq9ewxc status=running after 395s
+[chatgpt] sd_mxbgfh1j1m9eq9ewxc status=running after 410s
+[chatgpt] sd_mxbgfh1j1m9eq9ewxc status=running after 426s
+[chatgpt] sd_mxbgfh1j1m9eq9ewxc status=running after 442s
+[chatgpt] sd_mxbgfh1j1m9eq9ewxc status=running after 458s
+[chatgpt] sd_mxbgfh1j1m9eq9ewxc status=running after 474s
+[chatgpt] sd_mxbgfh1j1m9eq9ewxc status=running after 489s
+[chatgpt] sd_mxbgfh1j1m9eq9ewxc status=running after 505s
+[chatgpt] sd_mxbgfh1j1m9eq9ewxc status=running after 521s
+[chatgpt] sd_mxbgfh1j1m9eq9ewxc status=running after 537s
+[chatgpt] sd_mxbgfh1j1m9eq9ewxc status=running after 553s
+[chatgpt] sd_mxbgfh1j1m9eq9ewxc status=running after 568s
+[chatgpt] sd_mxbgfh1j1m9eq9ewxc status=ready after 584s
+[aimode] sd_mxbgfhsprk1swzfw2 status=running after 0s
+[aimode] sd_mxbgfhsprk1swzfw2 status=running after 16s
+[aimode] sd_mxbgfhsprk1swzfw2 status=running after 32s
+[aimode] sd_mxbgfhsprk1swzfw2 status=running after 48s
+[aimode] sd_mxbgfhsprk1swzfw2 status=running after 63s
+[aimode] sd_mxbgfhsprk1swzfw2 status=running after 79s
+[aimode] sd_mxbgfhsprk1swzfw2 status=running after 95s
+[aimode] sd_mxbgfhsprk1swzfw2 status=running after 111s
+[aimode] sd_mxbgfhsprk1swzfw2 status=running after 126s
+[aimode] sd_mxbgfhsprk1swzfw2 status=running after 142s
+[aimode] sd_mxbgfhsprk1swzfw2 status=running after 158s
+[aimode] sd_mxbgfhsprk1swzfw2 status=running after 174s
+[aimode] sd_mxbgfhsprk1swzfw2 status=running after 189s
+[aimode] sd_mxbgfhsprk1swzfw2 status=running after 205s
+[aimode] sd_mxbgfhsprk1swzfw2 status=running after 221s
+[aimode] sd_mxbgfhsprk1swzfw2 status=running after 237s
+[aimode] sd_mxbgfhsprk1swzfw2 status=running after 253s
+[aimode] sd_mxbgfhsprk1swzfw2 status=running after 268s
+[aimode] sd_mxbgfhsprk1swzfw2 status=running after 284s
+[aimode] sd_mxbgfhsprk1swzfw2 status=running after 300s
+[aimode] sd_mxbgfhsprk1swzfw2 status=running after 316s
+[aimode] sd_mxbgfhsprk1swzfw2 status=running after 331s
+[aimode] sd_mxbgfhsprk1swzfw2 status=running after 347s
+[aimode] sd_mxbgfhsprk1swzfw2 status=running after 363s
+[aimode] sd_mxbgfhsprk1swzfw2 status=running after 379s
+[aimode] sd_mxbgfhsprk1swzfw2 status=running after 394s
+[aimode] sd_mxbgfhsprk1swzfw2 status=running after 410s
+[aimode] sd_mxbgfhsprk1swzfw2 status=running after 426s
+[aimode] sd_mxbgfhsprk1swzfw2 status=running after 442s
+[aimode] sd_mxbgfhsprk1swzfw2 status=running after 458s
+[aimode] sd_mxbgfhsprk1swzfw2 status=running after 474s
+[aimode] sd_mxbgfhsprk1swzfw2 status=running after 489s
+[aimode] sd_mxbgfhsprk1swzfw2 status=running after 505s
+[aimode] sd_mxbgfhsprk1swzfw2 status=running after 521s
+[aimode] sd_mxbgfhsprk1swzfw2 status=running after 537s
+[aimode] sd_mxbgfhsprk1swzfw2 status=running after 553s
+[aimode] sd_mxbgfhsprk1swzfw2 status=running after 568s
+[aimode] sd_mxbgfhsprk1swzfw2 status=running after 586s
+[aimode] sd_mxbgfhsprk1swzfw2 status=running after 603s
+[aimode] sd_mxbgfhsprk1swzfw2 status=running after 618s
+[aimode] sd_mxbgfhsprk1swzfw2 status=running after 634s
+[aimode] sd_mxbgfhsprk1swzfw2 status=running after 650s
+[aimode] sd_mxbgfhsprk1swzfw2 status=running after 666s
+[aimode] sd_mxbgfhsprk1swzfw2 status=running after 682s
+[aimode] sd_mxbgfhsprk1swzfw2 status=running after 698s
+[aimode] sd_mxbgfhsprk1swzfw2 status=running after 714s
+[aimode] sd_mxbgfhsprk1swzfw2 status=running after 729s
+[aimode] sd_mxbgfhsprk1swzfw2 status=running after 745s
+[aimode] sd_mxbgfhsprk1swzfw2 status=running after 761s
+[aimode] sd_mxbgfhsprk1swzfw2 status=running after 777s
+[aimode] sd_mxbgfhsprk1swzfw2 status=running after 792s
+[aimode] sd_mxbgfhsprk1swzfw2 status=running after 808s
+[aimode] sd_mxbgfhsprk1swzfw2 status=running after 824s
+[aimode] sd_mxbgfhsprk1swzfw2 status=running after 840s
+[aimode] sd_mxbgfhsprk1swzfw2 status=running after 855s
+[aimode] sd_mxbgfhsprk1swzfw2 status=running after 871s
+[aimode] sd_mxbgfhsprk1swzfw2 status=running after 887s
+[aimode] sd_mxbgfhsprk1swzfw2 status=running after 903s
+[aimode] sd_mxbgfhsprk1swzfw2 status=running after 918s
+[aimode] sd_mxbgfhsprk1swzfw2 status=running after 935s
+[aimode] sd_mxbgfhsprk1swzfw2 status=running after 953s
+[aimode] sd_mxbgfhsprk1swzfw2 status=running after 968s
+[aimode] sd_mxbgfhsprk1swzfw2 status=running after 984s
+[aimode] sd_mxbgfhsprk1swzfw2 status=running after 1000s
+[aimode] sd_mxbgfhsprk1swzfw2 status=running after 1016s
+[aimode] sd_mxbgfhsprk1swzfw2 status=running after 1032s
+[aimode] sd_mxbgfhsprk1swzfw2 status=running after 1048s
+[aimode] sd_mxbgfhsprk1swzfw2 status=running after 1063s
+[aimode] sd_mxbgfhsprk1swzfw2 status=running after 1079s
+[aimode] sd_mxbgfhsprk1swzfw2 status=running after 1095s
+[aimode] sd_mxbgfhsprk1swzfw2 status=running after 1111s
+[aimode] sd_mxbgfhsprk1swzfw2 status=running after 1127s
+[aimode] sd_mxbgfhsprk1swzfw2 status=running after 1143s
+[aimode] sd_mxbgfhsprk1swzfw2 status=running after 1158s
+[aimode] sd_mxbgfhsprk1swzfw2 status=running after 1174s
+[aimode] sd_mxbgfhsprk1swzfw2 status=running after 1191s
+[aimode] sd_mxbgfhsprk1swzfw2 status=running after 1207s
+[aimode] sd_mxbgfhsprk1swzfw2 status=running after 1223s
+[aimode] sd_mxbgfhsprk1swzfw2 status=running after 1239s
+[aimode] sd_mxbgfhsprk1swzfw2 status=running after 1254s
+[aimode] sd_mxbgfhsprk1swzfw2 status=running after 1270s
+[aimode] sd_mxbgfhsprk1swzfw2 status=running after 1286s
+[aimode] sd_mxbgfhsprk1swzfw2 status=running after 1302s
+[aimode] sd_mxbgfhsprk1swzfw2 status=running after 1317s
+[aimode] sd_mxbgfhsprk1swzfw2 status=running after 1333s
+[aimode] sd_mxbgfhsprk1swzfw2 status=running after 1349s
+[aimode] sd_mxbgfhsprk1swzfw2 status=running after 1365s
+[aimode] sd_mxbgfhsprk1swzfw2 status=running after 1381s
+[aimode] sd_mxbgfhsprk1swzfw2 status=running after 1397s
+[aimode] sd_mxbgfhsprk1swzfw2 status=running after 1412s
+[aimode] sd_mxbgfhsprk1swzfw2 status=running after 1428s
+[aimode] sd_mxbgfhsprk1swzfw2 status=running after 1444s
+[aimode] sd_mxbgfhsprk1swzfw2 status=running after 1460s
+[aimode] sd_mxbgfhsprk1swzfw2 status=running after 1475s
+[aimode] sd_mxbgfhsprk1swzfw2 status=running after 1491s
+[aimode] sd_mxbgfhsprk1swzfw2 status=running after 1507s
+[aimode] sd_mxbgfhsprk1swzfw2 status=running after 1523s
+[aimode] sd_mxbgfhsprk1swzfw2 status=running after 1539s
+[aimode] sd_mxbgfhsprk1swzfw2 status=running after 1555s
+[aimode] sd_mxbgfhsprk1swzfw2 status=running after 1570s
+[aimode] sd_mxbgfhsprk1swzfw2 status=running after 1586s
+[aimode] sd_mxbgfhsprk1swzfw2 status=running after 1602s
+[aimode] sd_mxbgfhsprk1swzfw2 status=running after 1618s
+[aimode] sd_mxbgfhsprk1swzfw2 status=running after 1633s
+[aimode] sd_mxbgfhsprk1swzfw2 status=running after 1649s
+[aimode] sd_mxbgfhsprk1swzfw2 status=running after 1665s
+[aimode] sd_mxbgfhsprk1swzfw2 status=running after 1681s
+[aimode] sd_mxbgfhsprk1swzfw2 status=running after 1697s
+[aimode] sd_mxbgfhsprk1swzfw2 status=running after 1712s
+[aimode] sd_mxbgfhsprk1swzfw2 status=running after 1728s
+[aimode] sd_mxbgfhsprk1swzfw2 status=running after 1744s
+[aimode] sd_mxbgfhsprk1swzfw2 status=running after 1760s
+[aimode] sd_mxbgfhsprk1swzfw2 status=running after 1776s
+[aimode] sd_mxbgfhsprk1swzfw2 status=running after 1791s
+[aimode] sd_mxbgfhsprk1swzfw2 status=running after 1807s
+[aimode] sd_mxbgfhsprk1swzfw2 status=running after 1823s
+[aimode] sd_mxbgfhsprk1swzfw2 status=running after 1839s
+[aimode] sd_mxbgfhsprk1swzfw2 status=running after 1855s
+[aimode] sd_mxbgfhsprk1swzfw2 status=running after 1870s
+[aimode] sd_mxbgfhsprk1swzfw2 status=running after 1886s
+[aimode] sd_mxbgfhsprk1swzfw2 status=running after 1902s
+[aimode] sd_mxbgfhsprk1swzfw2 status=running after 1918s
+[aimode] sd_mxbgfhsprk1swzfw2 status=running after 1934s
+[aimode] sd_mxbgfhsprk1swzfw2 status=running after 1949s
+[aimode] sd_mxbgfhsprk1swzfw2 status=running after 1965s
+[aimode] sd_mxbgfhsprk1swzfw2 status=running after 1981s
+[aimode] sd_mxbgfhsprk1swzfw2 status=running after 1997s
+[aimode] sd_mxbgfhsprk1swzfw2 status=running after 2012s
+[aimode] sd_mxbgfhsprk1swzfw2 status=running after 2028s
+[aimode] sd_mxbgfhsprk1swzfw2 status=running after 2044s
+[aimode] sd_mxbgfhsprk1swzfw2 status=running after 2060s
+[aimode] sd_mxbgfhsprk1swzfw2 status=running after 2076s
+[aimode] sd_mxbgfhsprk1swzfw2 status=running after 2091s
+[aimode] sd_mxbgfhsprk1swzfw2 status=running after 2107s
+[aimode] sd_mxbgfhsprk1swzfw2 status=running after 2123s
+[aimode] sd_mxbgfhsprk1swzfw2 status=running after 2139s
+[aimode] sd_mxbgfhsprk1swzfw2 status=running after 2155s
+[aimode] sd_mxbgfhsprk1swzfw2 status=running after 2171s
+[aimode] sd_mxbgfhsprk1swzfw2 status=running after 2186s
+[aimode] sd_mxbgfhsprk1swzfw2 status=running after 2202s
+[aimode] sd_mxbgfhsprk1swzfw2 status=running after 2218s
+[aimode] sd_mxbgfhsprk1swzfw2 status=running after 2234s
+[aimode] sd_mxbgfhsprk1swzfw2 status=running after 2250s
+[aimode] sd_mxbgfhsprk1swzfw2 status=running after 2266s
+[aimode] sd_mxbgfhsprk1swzfw2 status=running after 2282s
+[aimode] sd_mxbgfhsprk1swzfw2 status=running after 2298s
+[aimode] sd_mxbgfhsprk1swzfw2 status=running after 2315s
+[aimode] sd_mxbgfhsprk1swzfw2 status=running after 2331s
+[aimode] sd_mxbgfhsprk1swzfw2 status=running after 2347s
+[aimode] sd_mxbgfhsprk1swzfw2 status=running after 2364s
+[aimode] sd_mxbgfhsprk1swzfw2 status=running after 2380s
+[aimode] sd_mxbgfhsprk1swzfw2 status=running after 2396s
+[aimode] sd_mxbgfhsprk1swzfw2 status=running after 2412s
+[aimode] sd_mxbgfhsprk1swzfw2 status=running after 2428s
+[aimode] sd_mxbgfhsprk1swzfw2 status=running after 2443s
+[aimode] sd_mxbgfhsprk1swzfw2 status=running after 2459s
+[aimode] sd_mxbgfhsprk1swzfw2 status=running after 2475s
+[aimode] sd_mxbgfhsprk1swzfw2 status=running after 2491s
+[aimode] sd_mxbgfhsprk1swzfw2 status=running after 2507s
+[aimode] sd_mxbgfhsprk1swzfw2 status=running after 2523s
+[aimode] sd_mxbgfhsprk1swzfw2 status=running after 2539s
+[aimode] sd_mxbgfhsprk1swzfw2 status=running after 2555s
+[aimode] sd_mxbgfhsprk1swzfw2 status=running after 2571s
+[aimode] sd_mxbgfhsprk1swzfw2 status=running after 2586s
+[aimode] sd_mxbgfhsprk1swzfw2 status=running after 2602s
+[aimode] sd_mxbgfhsprk1swzfw2 status=running after 2618s
+[aimode] sd_mxbgfhsprk1swzfw2 status=running after 2634s
+[aimode] sd_mxbgfhsprk1swzfw2 status=running after 2650s
+[aimode] sd_mxbgfhsprk1swzfw2 status=running after 2665s
+[aimode] sd_mxbgfhsprk1swzfw2 status=running after 2681s
+[aimode] sd_mxbgfhsprk1swzfw2 status=running after 2697s
+[aimode] sd_mxbgfhsprk1swzfw2 status=running after 2713s
+Traceback (most recent call last):
+  File "/Users/Admin/Documents/New project/ai-search-sources/collect.py", line 159, in <module>
+    main()
+    ~~~~^^
+  File "/Users/Admin/Documents/New project/ai-search-sources/collect.py", line 153, in main
+    aimode = wait_and_download(token, aimode_snap, "aimode")
+  File "/Users/Admin/Documents/New project/ai-search-sources/collect.py", line 94, in wait_and_download
+    raise TimeoutError(f"{label} job not ready after {MAX_WAIT_SECONDS}s")
+TimeoutError: aimode job not ready after 2700s
+exit 1

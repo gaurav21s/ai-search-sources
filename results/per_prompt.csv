@@ -1,0 +1,31 @@
+prompt_id,category,prompt,google_results,google_domains,chatgpt_ok,chatgpt_search_flag,chatgpt_citations,chatgpt_domains,chatgpt_domain_in_google,aimode_ok,aimode_sources,aimode_cited_flag,aimode_domains,aimode_domain_in_google,google_top1_cited_by_chatgpt,google_top1_cited_by_aimode,chatgpt_vs_aimode_domain_jaccard
+1,best,best vector database for RAG in production,9,9,True,True,11,9,0,True,1,1,1,1,False,False,0.0
+2,best,best python library for web scraping,9,8,True,True,3,3,0,True,2,2,2,1,False,False,0.0
+3,best,best open source LLM observability tool,9,9,True,False,14,9,0,True,2,2,2,0,False,False,0.0
+4,best,best framework for building AI agents in python,8,8,True,False,10,9,2,True,2,2,2,0,False,False,0.0
+5,best,best way to run LLMs locally on a laptop,7,7,True,True,6,4,0,True,2,2,2,1,False,True,0.0
+6,best,best embedding model for semantic search,9,9,True,True,2,1,0,True,3,3,3,0,False,False,0.0
+7,best,best tool for evaluating RAG pipelines,9,9,True,True,14,11,1,True,3,3,3,1,False,False,0.16666666666666666
+8,best,best headless browser for automation,8,8,True,True,8,6,1,True,2,2,2,0,False,False,0.0
+9,best,best managed postgres for a startup,8,8,True,True,8,8,2,True,1,1,1,1,False,False,0.125
+10,best,best AI code review tool,9,9,True,True,9,9,0,True,5,5,4,1,False,False,0.0
+11,how,how to reduce hallucinations in RAG,9,8,True,False,5,5,0,True,7,7,7,2,False,False,0.09090909090909091
+12,how,how to add memory to an AI agent,7,7,True,True,6,6,0,True,2,2,2,0,False,False,0.0
+13,how,how to stream responses from an LLM API in python,7,7,True,True,1,1,1,True,2,2,2,1,False,False,0.5
+14,how,how to chunk documents for RAG,8,7,True,False,5,3,0,True,2,2,2,0,False,False,0.0
+15,how,how to deploy a FastAPI app with Docker,7,6,True,True,4,2,1,True,1,1,1,1,True,True,0.5
+16,how,how to rate limit API requests in python,8,7,True,True,1,1,0,True,1,1,1,0,False,False,0.0
+17,how,how to fine tune a small language model with LoRA,7,6,True,True,4,1,1,True,2,2,2,2,False,True,0.5
+18,how,how to secure an MCP server,8,8,True,True,7,3,0,True,13,13,11,1,False,False,0.07692307692307693
+19,how,how to cache LLM responses to cut costs,9,9,True,True,2,2,0,True,2,2,2,1,False,False,0.0
+20,how,how to test LLM prompts automatically,7,7,True,True,8,5,0,True,2,2,2,1,False,False,0.0
+21,what,what is the Model Context Protocol,7,7,True,False,8,3,0,True,1,1,1,0,False,False,0.0
+22,what,what is retrieval augmented generation,8,8,True,False,3,3,0,True,7,7,7,0,False,False,0.25
+23,what,what is a vector embedding,9,9,True,True,2,2,1,True,3,3,3,3,True,True,0.25
+24,what,what is speculative decoding in LLM inference,9,7,True,True,3,3,1,True,1,1,1,0,False,False,0.0
+25,what,what is prompt injection,9,9,True,False,3,2,0,True,7,7,7,1,False,False,0.125
+26,compare,LangGraph vs CrewAI,9,9,True,True,6,4,0,True,2,2,2,0,False,False,0.0
+27,compare,pgvector vs Pinecone,9,9,True,True,4,2,1,True,2,2,2,2,False,False,0.0
+28,compare,Playwright vs Selenium,8,8,True,False,3,3,0,True,2,2,2,1,False,True,0.0
+29,compare,vLLM vs Ollama,9,9,True,False,5,4,2,True,10,10,10,6,True,True,0.16666666666666666
+30,compare,FastAPI vs Flask,8,8,True,False,4,4,1,True,2,2,2,0,False,False,0.0

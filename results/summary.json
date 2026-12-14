@@ -1,0 +1,482 @@
+{
+  "prompts_with_google": 30,
+  "google_results_total": 247,
+  "google_results_unresolved": 0,
+  "chatgpt_records_ok": 30,
+  "aimode_records_ok": 30,
+  "errors": 0,
+  "chatgpt_search_flag_true": 20,
+  "chatgpt_with_citations": 30,
+  "chatgpt_flag_false_but_cited": 10,
+  "chatgpt_citations_mean_when_cited": 5.633,
+  "chatgpt_domains_mean_when_cited": 4.267,
+  "aimode_with_sources": 30,
+  "aimode_sources_mean": 3.133,
+  "aimode_domains_mean": 3.033,
+  "chatgpt_domain_overlap": {
+    "hits": 15,
+    "total": 128,
+    "share": 0.117
+  },
+  "aimode_domain_overlap": {
+    "hits": 28,
+    "total": 91,
+    "share": 0.308
+  },
+  "chatgpt_prompts_with_zero_google_overlap": 18,
+  "aimode_prompts_with_zero_google_overlap": 12,
+  "google_top1_cited_by_chatgpt": 3,
+  "google_top1_cited_by_aimode": 6,
+  "chatgpt_vs_aimode_domain_jaccard_mean": 0.092,
+  "by_category": {
+    "best": {
+      "prompts": 10,
+      "chatgpt_with_citations": 10,
+      "chatgpt_domain_overlap": 0.087,
+      "aimode_domain_overlap": 0.273
+    },
+    "compare": {
+      "prompts": 5,
+      "chatgpt_with_citations": 5,
+      "chatgpt_domain_overlap": 0.235,
+      "aimode_domain_overlap": 0.5
+    },
+    "how": {
+      "prompts": 10,
+      "chatgpt_with_citations": 10,
+      "chatgpt_domain_overlap": 0.103,
+      "aimode_domain_overlap": 0.281
+    },
+    "what": {
+      "prompts": 5,
+      "chatgpt_with_citations": 5,
+      "chatgpt_domain_overlap": 0.154,
+      "aimode_domain_overlap": 0.211
+    }
+  },
+  "domain_types": {
+    "chatgpt": {
+      "other site": {
+        "count": 81,
+        "share": 0.633
+      },
+      "docs": {
+        "count": 23,
+        "share": 0.18
+      },
+      "code host": {
+        "count": 14,
+        "share": 0.109
+      },
+      "reference": {
+        "count": 10,
+        "share": 0.078
+      }
+    },
+    "aimode": {
+      "other site": {
+        "count": 59,
+        "share": 0.648
+      },
+      "blog platform": {
+        "count": 8,
+        "share": 0.088
+      },
+      "reference": {
+        "count": 8,
+        "share": 0.088
+      },
+      "community": {
+        "count": 7,
+        "share": 0.077
+      },
+      "docs": {
+        "count": 4,
+        "share": 0.044
+      },
+      "video": {
+        "count": 3,
+        "share": 0.033
+      },
+      "code host": {
+        "count": 2,
+        "share": 0.022
+      }
+    },
+    "google_top10": {
+      "other site": {
+        "count": 159,
+        "share": 0.665
+      },
+      "community": {
+        "count": 34,
+        "share": 0.142
+      },
+      "blog platform": {
+        "count": 16,
+        "share": 0.067
+      },
+      "video": {
+        "count": 12,
+        "share": 0.05
+      },
+      "reference": {
+        "count": 9,
+        "share": 0.038
+      },
+      "docs": {
+        "count": 5,
+        "share": 0.021
+      },
+      "code host": {
+        "count": 4,
+        "share": 0.017
+      }
+    }
+  },
+  "top_domains": {
+    "chatgpt": [
+      [
+        "github.com",
+        12
+      ],
+      [
+        "docs.langchain.com",
+        4
+      ],
+      [
+        "langchain-ai.github.io",
+        3
+      ],
+      [
+        "cloud.google.com",
+        3
+      ],
+      [
+        "developers.openai.com",
+        3
+      ],
+      [
+        "pinecone.io",
+        2
+      ],
+      [
+        "aimultiple.com",
+        2
+      ],
+      [
+        "playwright.dev",
+        2
+      ],
+      [
+        "phoenix.arize.com",
+        2
+      ],
+      [
+        "mlflow.org",
+        2
+      ],
+      [
+        "docs.crewai.com",
+        2
+      ],
+      [
+        "huggingface.co",
+        2
+      ],
+      [
+        "aws.amazon.com",
+        2
+      ],
+      [
+        "learn.microsoft.com",
+        2
+      ],
+      [
+        "arxiv.org",
+        2
+      ]
+    ],
+    "aimode": [
+      [
+        "reddit.com",
+        6
+      ],
+      [
+        "medium.com",
+        4
+      ],
+      [
+        "encore.dev",
+        3
+      ],
+      [
+        "youtube.com",
+        3
+      ],
+      [
+        "ibm.com",
+        3
+      ],
+      [
+        "huggingface.co",
+        2
+      ],
+      [
+        "facebook.com",
+        2
+      ],
+      [
+        "aws.amazon.com",
+        2
+      ],
+      [
+        "redhat.com",
+        2
+      ],
+      [
+        "pecollective.com",
+        1
+      ],
+      [
+        "aimultiple.com",
+        1
+      ],
+      [
+        "dash0.com",
+        1
+      ],
+      [
+        "blog.jetbrains.com",
+        1
+      ],
+      [
+        "storagereview.com",
+        1
+      ],
+      [
+        "cognee.ai",
+        1
+      ]
+    ],
+    "google_top10": [
+      [
+        "reddit.com",
+        20
+      ],
+      [
+        "medium.com",
+        15
+      ],
+      [
+        "youtube.com",
+        12
+      ],
+      [
+        "dev.to",
+        7
+      ],
+      [
+        "datacamp.com",
+        4
+      ],
+      [
+        "pinecone.io",
+        3
+      ],
+      [
+        "stackoverflow.com",
+        3
+      ],
+      [
+        "ibm.com",
+        2
+      ],
+      [
+        "facebook.com",
+        2
+      ],
+      [
+        "pub.towardsai.net",
+        2
+      ],
+      [
+        "langchain.com",
+        2
+      ],
+      [
+        "braintrust.dev",
+        2
+      ],
+      [
+        "evidentlyai.com",
+        2
+      ],
+      [
+        "browserless.io",
+        2
+      ],
+      [
+        "digitalocean.com",
+        2
+      ]
+    ]
+  },
+  "chatgpt_repeat_variance": {
+    "prompts": 10,
+    "cited_vs_not_consistent": 10,
+    "mean_pairwise_domain_jaccard": 0.521,
+    "detail": [
+      {
+        "prompt_id": 1,
+        "runs": 3,
+        "searched": [
+          true,
+          true,
+          true
+        ],
+        "citations": [
+          9,
+          11,
+          7
+        ],
+        "pairwise_domain_jaccard": 0.546
+      },
+      {
+        "prompt_id": 4,
+        "runs": 3,
+        "searched": [
+          true,
+          true,
+          true
+        ],
+        "citations": [
+          9,
+          8,
+          10
+        ],
+        "pairwise_domain_jaccard": 0.388
+      },
+      {
+        "prompt_id": 7,
+        "runs": 3,
+        "searched": [
+          true,
+          true,
+          true
+        ],
+        "citations": [
+          11,
+          8,
+          8
+        ],
+        "pairwise_domain_jaccard": 0.293
+      },
+      {
+        "prompt_id": 11,
+        "runs": 3,
+        "searched": [
+          true,
+          true,
+          true
+        ],
+        "citations": [
+          5,
+          6,
+          6
+        ],
+        "pairwise_domain_jaccard": 0.635
+      },
+      {
+        "prompt_id": 14,
+        "runs": 3,
+        "searched": [
+          true,
+          true,
+          true
+        ],
+        "citations": [
+          3,
+          4,
+          3
+        ],
+        "pairwise_domain_jaccard": 0.667
+      },
+      {
+        "prompt_id": 18,
+        "runs": 3,
+        "searched": [
+          true,
+          true,
+          true
+        ],
+        "citations": [
+          3,
+          4,
+          3
+        ],
+        "pairwise_domain_jaccard": 0.278
+      },
+      {
+        "prompt_id": 21,
+        "runs": 3,
+        "searched": [
+          true,
+          true,
+          true
+        ],
+        "citations": [
+          3,
+          3,
+          3
+        ],
+        "pairwise_domain_jaccard": 1.0
+      },
+      {
+        "prompt_id": 24,
+        "runs": 3,
+        "searched": [
+          true,
+          true,
+          true
+        ],
+        "citations": [
+          3,
+          2,
+          1
+        ],
+        "pairwise_domain_jaccard": 0.5
+      },
+      {
+        "prompt_id": 26,
+        "runs": 3,
+        "searched": [
+          true,
+          true,
+          true
+        ],
+        "citations": [
+          4,
+          8,
+          4
+        ],
+        "pairwise_domain_jaccard": 0.333
+      },
+      {
+        "prompt_id": 29,
+        "runs": 3,
+        "searched": [
+          true,
+          true,
+          true
+        ],
+        "citations": [
+          4,
+          2,
+          5
+        ],
+        "pairwise_domain_jaccard": 0.567
+      }
+    ]
+  }
+}

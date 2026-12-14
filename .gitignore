@@ -1,0 +1,6 @@
+.env
+__pycache__/
+raw_full/
+*_dry.json
+*_dry.csv
+.DS_Store
